@@ -1,0 +1,28 @@
+# Robots.txt for Amma Designs - Interior Designer Hyderabad
+# https://ammadesigns.in
+
+# Allow all search engines to crawl everything
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://ammadesigns.in/sitemap.xml
+
+# Crawl-delay (optional - be nice to the server)
+Crawl-delay: 1
+
+# Block access to development/build files (these won't exist in production anyway)
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /src/
+
+# Allow important resources
+Allow: /assets/
+Allow: /projects/
+Allow: /*.css
+Allow: /*.js
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.png
+Allow: /*.webp
+Allow: /*.mp4
